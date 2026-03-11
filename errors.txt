@@ -1,0 +1,8 @@
+src/components/editor/ChoiceEditor.tsx(1,42): error TS6196: 'EffectOperation' is declared but never used.
+src/components/editor/ChoiceEditor.tsx(1,59): error TS6196: 'Operator' is declared but never used.
+src/components/Layout.tsx(1,1): error TS6133: 'ReactNode' is declared but its value is never read.
+src/components/Layout.tsx(1,10): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/Layout.tsx(3,20): error TS6133: 'PenTool' is declared but its value is never read.
+src/engine/StoryEngine.ts(1,62): error TS6196: 'Story' is declared but never used.
+src/services/AIService.ts(5,52): error TS6133: 'storyContext' is declared but its value is never read.
+src/stores/useStoryStore.ts(4,31): error TS6133: 'PlaythroughData' is declared but its value is never read.
